@@ -1,0 +1,9 @@
+[submodule "docker"]
+	path = docker
+	url = git@github.com:dgrue/peerspective-docker.git
+[submodule "web"]
+	path = web
+	url = git@github.com:dgrue/peerspective-web.git
+[submodule "api"]
+	path = api
+	url = git@github.com:dgrue/peerspective-api.git
